@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DS Loxhoriz - Thiết kế đồ họa & Brand Identity</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-in {
+  animation: fadeIn 1s ease-out;
+}
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(139, 92, 246, 0.5); }
+  50% { box-shadow: 0 0 30px rgba(139, 92, 246, 0.8); }
+}
+.glow {
+  animation: glow 2s infinite;
+}
+.hover-lift:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+@keyframes pulse-bg {
+  0%, 100% { background-color: rgba(139, 92, 246, 0.1); }
+  50% { background-color: rgba(139, 92, 246, 0.2); }
+}
+.pulse-bg {
+  animation: pulse-bg 3s infinite;
+}
+</style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-black via-gray-900 to-black text-white font-sans overflow-auto" style="scroll-behavior: smooth;">
+<!-- Header -->
+<header class="flex items-center justify-between px-8 py-6 fade-in">
+<div class="flex items-center gap-3">
+<div class="text-3xl font-bold bg-gradient-to-r from-purple-500 to-cyan-400 bg-clip-text text-transparent glow">
+DS
+</div>
+<span class="tracking-widest text-sm text-gray-300">LOXHORIZ · FINITY EFFECT</span>
+</div>
+<nav class="flex gap-8 text-sm uppercase">
+<a href="#products" class="hover:text-cyan-400 transition-colors duration-300">Sản phẩm</a>
+<a class="hover:text-cyan-400 transition-colors duration-300">Dịch vụ</a>
+<a class="hover:text-cyan-400 transition-colors duration-300">Portfolio</a>
+<a class="hover:text-cyan-400 transition-colors duration-300">Liên hệ</a>
+</nav>
+</header>
+
+<!-- Hero -->
+<section class="grid md:grid-cols-2 gap-12 px-8 py-20 items-center fade-in">
+<div>
+<h1 class="text-5xl font-extrabold leading-tight bg-gradient-to-r from-purple-500 via-blue-500 to-cyan-400 bg-clip-text text-transparent animate-pulse">
+Thiết kế đồ họa<br />Tương lai – Hiệu quả – Khác biệt
+</h1>
+<p class="mt-6 text-gray-300 max-w-xl text-lg">
+Nơi hội tụ các sản phẩm thiết kế cao cấp: logo, brand identity, UI/UX,
+poster, social kit và giải pháp hình ảnh cho thương hiệu hiện đại.
+</p>
+<div class="mt-8 flex gap-4">
+<button onclick="scrollToProducts()" class="px-6 py-3 rounded-xl bg-gradient-to-r from-purple-600 to-cyan-500 shadow-lg hover:shadow-xl hover-lift transition-all duration-300">
+Khám phá sản phẩm
+</button>
+<button onclick="viewPortfolio()" class="px-6 py-3 rounded-xl border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-black transition-all duration-300 hover-lift">
+Xem Portfolio
+</button>
+</div>
+<div class="mt-8 flex justify-center">
+<button onclick="scrollToProducts()" class="animate-bounce text-cyan-400 hover:text-cyan-300 transition-colors duration-300">
+<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute inset-0 blur-3xl bg-gradient-to-r from-purple-600 to-cyan-500 opacity-30 animate-pulse"></div>
+<div class="relative rounded-2xl bg-neutral-900 p-10 text-center shadow-2xl hover-lift transition-transform duration-300">
+<p class="text-sm uppercase tracking-widest text-gray-400">Visual Reborn</p>
+<h3 class="text-2xl font-bold mt-2 text-white">Tái sinh diện mạo thương hiệu</h3>
+</div>
+</div>
+</section>
+
+<!-- Products -->
+<section id="products" class="px-8 py-16 text-center fade-in">
+<h1 class="text-5xl font-extrabold bg-gradient-to-r from-purple-500 via-blue-500 to-cyan-400 bg-clip-text text-transparent animate-pulse">
+Sản phẩm thiết kế đồ họa
+</h1>
+<p class="mt-4 text-gray-400 max-w-2xl mx-auto text-lg">
+Bộ sưu tập giải pháp thiết kế cao cấp dành cho thương hiệu hiện đại, startup và doanh nghiệp công nghệ.
+</p>
+</section>
+
+<section class="px-8 pb-24 fade-in">
+<div class="grid md:grid-cols-3 gap-10">
+<div class="group rounded-3xl bg-neutral-900 overflow-hidden hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-2xl hover-lift">
+<div class="relative h-56 overflow-hidden">
+<img src="photo-1522199710521-72d69614c702.jpg" alt="Logo & Brand Identity Kit" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+<span class="absolute top-4 left-4 text-xs px-3 py-1 rounded-full bg-gradient-to-r from-purple-600 to-cyan-500 shadow-lg">Best Seller</span>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-white">Logo & Brand Identity Kit</h3>
+<p class="mt-2 text-cyan-400 font-bold glow">12.000.000đ</p>
+<button onclick="viewDetails('Logo & Brand Identity Kit')" class="mt-6 w-full py-3 rounded-xl bg-gradient-to-r from-purple-600 to-cyan-500 shadow-lg hover:shadow-xl hover-lift transition-all duration-300">Xem chi tiết</button>
+</div>
+</div>
+<div class="group rounded-3xl bg-neutral-900 overflow-hidden hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-2xl hover-lift">
+<div class="relative h-56 overflow-hidden">
+<img src="R.png" alt="UI/UX Website Design" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+<span class="absolute top-4 left-4 text-xs px-3 py-1 rounded-full bg-gradient-to-r from-purple-600 to-cyan-500 shadow-lg">Premium</span>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-white">UI/UX Website Design</h3>
+<p class="mt-2 text-cyan-400 font-bold glow">18.000.000đ</p>
+<button onclick="viewDetails('UI/UX Website Design')" class="mt-6 w-full py-3 rounded-xl bg-gradient-to-r from-purple-600 to-cyan-500 shadow-lg hover:shadow-xl hover-lift transition-all duration-300">Xem chi tiết</button>
+</div>
+</div>
+<div class="group rounded-3xl bg-neutral-900 overflow-hidden hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-2xl hover-lift">
+<div class="relative h-56 overflow-hidden">
+<img src="photo-1500530855697-b586d89ba3ee (1).jpg" alt="Poster & Campaign Visual" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+<span class="absolute top-4 left-4 text-xs px-3 py-1 rounded-full bg-gradient-to-r from-purple-600 to-cyan-500 shadow-lg">Hot</span>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-white">Poster & Campaign Visual</h3>
+<p class="mt-2 text-cyan-400 font-bold glow">6.000.000đ</p>
+<button onclick="viewDetails('Poster & Campaign Visual')" class="mt-6 w-full py-3 rounded-xl bg-gradient-to-r from-purple-600 to-cyan-500 shadow-lg hover:shadow-xl hover-lift transition-all duration-300">Xem chi tiết</button>
+</div>
+</div>
+<div class="group rounded-3xl bg-neutral-900 overflow-hidden hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-2xl hover-lift">
+<div class="relative h-56 overflow-hidden">
+<img src="photo-1558655146-d09347e92766.jpg" alt="Social Media Design Kit" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-white">Social Media Design Kit</h3>
+<p class="mt-2 text-cyan-400 font-bold glow">4.500.000đ</p>
+<button onclick="viewDetails('Social Media Design Kit')" class="mt-6 w-full py-3 rounded-xl bg-gradient-to-r from-purple-600 to-cyan-500 shadow-lg hover:shadow-xl hover-lift transition-all duration-300">Xem chi tiết</button>
+</div>
+</div>
+<div class="group rounded-3xl bg-neutral-900 overflow-hidden hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-2xl hover-lift">
+<div class="relative h-56 overflow-hidden">
+<img src="photo-1515378791036-0648a3ef77b2.jpg" alt="Brand Guideline Book" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-white">Brand Guideline Book</h3>
+<p class="mt-2 text-cyan-400 font-bold glow">9.000.000đ</p>
+<button onclick="viewDetails('Brand Guideline Book')" class="mt-6 w-full py-3 rounded-xl bg-gradient-to-r from-purple-600 to-cyan-500 shadow-lg hover:shadow-xl hover-lift transition-all duration-300">Xem chi tiết</button>
+</div>
+</div>
+<div class="group rounded-3xl bg-neutral-900 overflow-hidden hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-2xl hover-lift">
+<div class="relative h-56 overflow-hidden">
+<img src="photo-1492724441997-5dc865305da7.jpg" alt="Visual Reborn Campaign" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+<span class="absolute top-4 left-4 text-xs px-3 py-1 rounded-full bg-gradient-to-r from-purple-600 to-cyan-500 shadow-lg">Signature</span>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-white">Visual Reborn Campaign</h3>
+<p class="mt-2 text-cyan-400 font-bold glow">25.000.000đ</p>
+<button onclick="viewDetails('Visual Reborn Campaign')" class="mt-6 w-full py-3 rounded-xl bg-gradient-to-r from-purple-600 to-cyan-500 shadow-lg hover:shadow-xl hover-lift transition-all duration-300">Xem chi tiết</button>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="px-8 py-20 text-center fade-in">
+<h2 class="text-4xl font-bold bg-gradient-to-r from-purple-500 to-cyan-400 bg-clip-text text-transparent">Sẵn sàng nâng cấp thương hiệu?</h2>
+<p class="text-gray-400 mt-4 text-lg">Hãy để DS Loxhoriz đồng hành cùng bạn.</p>
+<button onclick="startNow()" class="mt-8 px-8 py-4 rounded-2xl bg-gradient-to-r from-purple-600 to-cyan-500 shadow-lg hover:shadow-xl hover-lift transition-all duration-300 glow">
+Bắt đầu ngay
+</button>
+</section>
+
+<!-- Visual Reborn Section -->
+<section class="px-8 py-24 bg-gradient-to-r from-purple-900/40 to-cyan-900/40 text-center fade-in pulse-bg">
+<h2 class="text-4xl font-bold bg-gradient-to-r from-purple-500 to-cyan-400 bg-clip-text text-transparent">Visual Reborn</h2>
+<p class="mt-4 text-gray-300 max-w-2xl mx-auto text-lg">
+Tái sinh diện mạo thương hiệu – từ nhận diện đến trải nghiệm hình ảnh đồng bộ trên mọi nền tảng.
+</p>
+</section>
+
+<!-- Footer -->
+<footer class="px-8 py-6 border-t border-neutral-800 text-sm text-gray-500 flex justify-between fade-in">
+<span>© 2025 DS Loxhoriz Studio</span>
+<span>Design the Future</span>
+</footer>
+
+<script>
+function scrollToProducts() {
+  document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
+}
+
+function viewPortfolio() {
+  alert('Portfolio đang được cập nhật. Vui lòng liên hệ để xem mẫu!');
+}
+
+function startNow() {
+  alert('Cảm ơn bạn! Chúng tôi sẽ liên hệ sớm để tư vấn.');
+}
+
+function buyNow() {
+  alert('Chức năng mua hàng đang được phát triển. Vui lòng liên hệ hotline: 0123-456-789');
+}
+
+function consultFree() {
+  alert('Tư vấn miễn phí! Gửi email đến: contact@dsloxhoriz.com hoặc gọi: 0123-456-789');
+}
+
+function viewDetails(product) {
+  alert('Chi tiết sản phẩm: ' + product + '\n\nLiên hệ để nhận báo giá và tư vấn chi tiết!');
+}
+</script>
+
+</body>
+</html>
